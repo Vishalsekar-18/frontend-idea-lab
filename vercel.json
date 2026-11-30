@@ -1,0 +1,5 @@
+{
+  "installCommand": "npm ci --prefix vec-web-frontend/frontend",
+  "buildCommand": "npm run build --prefix vec-web-frontend/frontend",
+  "outputDirectory": "vec-web-frontend/frontend/dist"
+}
